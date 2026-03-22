@@ -13,5 +13,13 @@
     "body-parser": "^2.2.2",
     "express": "^5.2.1",
     "express-handlebars": "^8.0.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vandrei-rar/webdev.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vandrei-rar/webdev/issues"
+  },
+  "homepage": "https://github.com/Vandrei-rar/webdev#readme"
 }

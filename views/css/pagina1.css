@@ -1,0 +1,28 @@
+body {
+    background-color: blue !important;
+    color: white;
+}
+
+a {
+    background-color: #fff;
+    color: blue;
+    font-weight: 700;
+    border: 2px solid #fff;
+}
+
+a:hover {
+    background-color: #667eea;
+    color: rgb(255, 255, 255);
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    
+    h1 {
+        font-size: 36px;
+    }
+    
+    p {
+        font-size: 16px;
+    }
+}

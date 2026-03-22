@@ -11,9 +11,9 @@ app.use(bodyParser.json())
 
 app.engine('handlebars', engine({ defaultLayout: 'main' }))
 app.set('view engine', 'handlebars')
+app.set('views', path.join(__dirname, 'views'))
 
-app.use(express.static(path.join(__dirname, 'views/css/'))) // Indicando pasta de arquivos estáticos css, pode ser usado para js e outros.
-app.use(express.static(path.join(__dirname, 'views/js/')))
+app.use(express.static(path.join(__dirname, 'views')))
 
 app.use("/", routes)
 

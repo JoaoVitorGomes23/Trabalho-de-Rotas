@@ -2,14 +2,15 @@ const express = require("express")
 const router = express.Router()
 
 router.get("/", (req, res) => {
-    res.render('index')
+    res.render('index', { css: 'index' })
 })
 
-router.get("/sobre/{:id}", (req, res) => {
+router.get('/pagina1', (req, res) => {
+    res.render('pagina1', { css: 'pagina1' })
+})
 
-    const id = req.params.id
-    
-    res.render("sobre", { id })
+router.get('/pagina2', (req, res) => {
+    res.render('pagina2', { css: 'pagina2' })
 })
 
 module.exports = router
